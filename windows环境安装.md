@@ -1,11 +1,11 @@
-## **1、安装anaconda：**
+### conda环境安装
 
 1. anaconda历史版本下载地址，选择相应的版本安装：[https://repo.anaconda.com/archive/](https://repo.anaconda.com/archive/)
 2. 安装anaconda时注意勾选环境变量：
 
 ![](https://intranetproxy.alipay.com/skylark/lark/0/2023/png/236163/1675844038846-18d6ec41-9b3f-404d-bc09-36f35582c4ee.png#clientId=ua04cfc42-7d86-4&from=paste&id=u39f3546b&originHeight=479&originWidth=585&originalType=url&ratio=1&rotation=0&showTitle=false&status=done&style=none&taskId=u5c3c84e3-bda7-4e2e-856a-be4d82ad400&title=)
 
-1. 安装完成后，点击anaconda prompt命令窗口：
+3. 安装完成后，点击anaconda prompt命令窗口：
 
 运行命令：
 conda config --set show_channel_urls yes
@@ -20,7 +20,7 @@ channels:
 - [http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/](http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/)
 show_channel_urls: true
 
-1. 生成虚拟环境：
+4. 生成虚拟环境：
 
 conda create -n funasr python=3.7
 conda activate funasr
