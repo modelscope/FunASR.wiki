@@ -27,10 +27,14 @@ conda activate funasr
 
 ### pytorch安装
 * 参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
-	CPU：
+* CPU：
+```
 conda install pytorch torchvision torchaudio cpuonly -c pytorch
-	GPU（确认本地cuda版本）：
+```
+* GPU:
+```
 conda install pytorch torchvision torchaudio **pytorch-cuda=11.6** -c pytorch -c nvidia
+```
 ## **3、modelscope：**
 	暂无；
 ## **4、git安装：**
