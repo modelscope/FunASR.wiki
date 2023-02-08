@@ -25,8 +25,8 @@ show_channel_urls: true
 conda create -n funasr python=3.7
 conda activate funasr
 
-### 安装pytorch
-参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
+### pytorch安装
+* 参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
 	CPU：
 conda install pytorch torchvision torchaudio cpuonly -c pytorch
 	GPU（确认本地cuda版本）：
