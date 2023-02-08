@@ -31,14 +31,12 @@ conda activate funasr
 ```
 conda install pytorch torchvision torchaudio cpuonly -c pytorch
 ```
-* GPU:
+* GPU(请确认本地cuda版本):
 ```
-conda install pytorch torchvision torchaudio **pytorch-cuda=11.6** -c pytorch -c nvidia
+conda install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia
 ```
-## **3、modelscope：**
-	暂无；
-## **4、git安装：**
-	详见 [Download for Windows](https://git-scm.com/download/win)；
+### git安装
+* 详见 [Download for Windows](https://git-scm.com/download/win)；
 	使用 git bash clone funasr；
 [https://aliyuque.antfin.com/lzr265946/gqqb6z/zqglpgpv2pcisg36?singleDoc#](https://aliyuque.antfin.com/lzr265946/gqqb6z/zqglpgpv2pcisg36?singleDoc#) 《FunASR for Windows》
 ## **5、funasr安装：**
