@@ -22,8 +22,7 @@ inference_pipeline = pipeline(
 rec_result = inference_pipeline(audio_in='wav.scp')
 print(rec_result)
 ```
-#### 
-模型训练
+#### 模型训练
 以8k uniasr中文模型为例
 ##### 代码(finetune.py)：
 ```python
