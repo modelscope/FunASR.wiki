@@ -7,12 +7,12 @@ conda create -n funasr python=3.7 #推荐python3.7
 conda activate funasr
 ```
 更多conda安装细节参考[https://docs.conda.io/en/latest/miniconda.html](https://docs.conda.io/en/latest/miniconda.html)
-### 安装pytorch(version >= 1.7.0)
+### pytorch安装(version >= 1.7.0)
 ```
 pip3 install torch torchvision torchaudio
 ```
 更多cuda版本对应的pytorch安装命令，请参考 [https://pytorch.org/get-started/locally](https://pytorch.org/get-started/locally)
-### 安装modelscope
+### modelscope安装
 ```
 pip config set global.index-url https://mirror.sjtu.edu.cn/pypi/web/simple #推荐使用上交pip源
 pip install "modelscope[audio]" -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html
