@@ -21,10 +21,10 @@ channels:
 show_channel_urls: true
 
 4. 生成虚拟环境：
-
 conda create -n funasr python=3.7
 conda activate funasr
-## **2、安装pytorch **
+
+### 安装pytorch
 参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
 	CPU：
 conda install pytorch torchvision torchaudio cpuonly -c pytorch
