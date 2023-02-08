@@ -4,9 +4,9 @@
 ## 简介
 FunASR是一个开源的语音识别框架，我们的初衷是希望在语音识别的学术研究和产业应用之间架起一座桥梁。通过支持ModelScope上发布的工业级语音识别模型的训练和微调，研发人员可以更方便地进行语音识别模型的研究和生产，促进语音识别生态的发展。
 ## 环境安装
-* [linux环境安装](linux)
-* [windows环境安装](windows)
-* [docker环境安装](docker)
+* [linux](linux)
+* [windows](windows)
+* [docker](docker)
 ## 快速启动
 * [快速推理](infer)
 * [快速训练](train)
