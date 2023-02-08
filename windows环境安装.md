@@ -7,9 +7,10 @@
 
 3. 安装完成后，点击anaconda prompt命令窗口：
 
-运行命令：
+* 运行命令：
 conda config --set show_channel_urls yes
-打开user下文件 .condarc，把里面的内容替换为清华源：
+* 打开user下文件 .condarc，把里面的内容替换为清华源：
+```
 channels:
 - [http://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch/](http://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch/)
 - [http://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/menpo/](http://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/menpo/)
@@ -19,7 +20,7 @@ channels:
 - [http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/](http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/)
 - [http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/](http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/)
 show_channel_urls: true
-
+```
 4. 生成虚拟环境：
 conda create -n funasr python=3.7
 conda activate funasr
