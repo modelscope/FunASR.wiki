@@ -14,6 +14,6 @@ FunASR是一个开源的语音识别框架，我们的初衷是希望在语音�
 ### modelscope模型横向对比
 [https://github.com/alibaba-damo-academy/FunASR/blob/main/docs/modelscope_models.md](https://github.com/alibaba-damo-academy/FunASR/blob/main/docs/modelscope_models.md)
 
-目前modelscope上主要有两种类型模型，paraformer和uniasr模型。paraformer模型主要用于离线语音识别业务，uniasr模型主要用于实时语音识别业务。接下来分别介绍paraformer、uniasr模型的推理和训练:
-* [paraformer](paraformer)
-* [uniasr](uniasr)
+目前modelscope上主要有两种类型模型，Paraformer和UniASR模型。Paraformer模型主要用于离线语音识别业务，UniASR模型主要用于实时语音识别业务。接下来分别介绍Paraformer、UniASR模型的推理和训练:
+* [Paraformer]Paraformer)
+* [UniASR](UniASR)
