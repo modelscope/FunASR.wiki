@@ -1,4 +1,4 @@
-#### 模型介绍
+### 模型介绍
 Paraformer是达摩院语音团队提出的一种高效的非自回归端到端语音识别框架。本项目为Paraformer中文通用语音识别模型，采用工业级数万小时的标注音频进行模型训练，保证了模型的通用识别效果。模型可以被应用于语音输入法、语音导航、智能会议纪要等场景。
 ![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2023/png/236163/1675323417187-04d86238-af2b-46b0-992d-d46d1c53e6a6.png#clientId=u328f3eb0-edcf-4&from=paste&height=737&id=ufd4eff71&name=image.png&originHeight=737&originWidth=849&originalType=binary&ratio=1&rotation=0&showTitle=false&size=310727&status=done&style=none&taskId=ucee56819-e573-4f82-93ee-05cf6b88ad2&title=&width=849)
 Paraformer模型结构如上图所示，由 Encoder、Predictor、Sampler、Decoder 与 Loss function 五部分组成。Encoder可以采用不同的网络结构，例如self-attention，conformer，SAN-M等。Predictor 为两层FFN，预测目标文字个数以及抽取目标文字对应的声学向量。Sampler 为无可学习参数模块，依据输入的声学向量和目标向量，生产含有语义的特征向量。Decoder 结构与自回归模型类似，为双向建模（自回归为单向建模）。Loss function 部分，除了交叉熵（CE）与 MWER 区分性优化目标，还包括了 Predictor 优化目标 MAE。
@@ -12,9 +12,11 @@ Paraformer模型结构如上图所示，由 Encoder、Predictor、Sampler、Deco
 
 - 论文： [Paraformer: Fast and Accurate Parallel Transformer for Non-autoregressive End-to-End Speech Recognition](https://arxiv.org/abs/2206.08317)
 - 论文解读：[Paraformer: 高识别率、高计算效率的单轮非自回归端到端语音识别模型](https://mp.weixin.qq.com/s/xQ87isj5_wxWiQs4qUXtVw)
-#### 模型推理
+
+### 模型推理
 以16k paraformer-large中文模型为例
-##### 代码
+
+#### 代码(infer.py)
 
 - 若输入格式为文件wav.scp(注：文件名需要以.scp结尾)，可添加 output_dir 参数将识别结果写入文件中，api调用方式可参考如下范例:
 ```python
@@ -30,10 +32,10 @@ inference_pipeline = pipeline(
 rec_result = inference_pipeline(audio_in='wav.scp')
 print(rec_result)
 ```
-#### 
+###
 模型训练
 以16k paraformer-large中文模型为例
-##### 代码(finetune.py)：
+#### 代码(finetune.py)：
 ```python
 import os
 import json
@@ -119,13 +121,13 @@ if __name__ == '__main__':
 
 ```
 
-##### 流程：
+#### 流程：
 modelscope模型资源下载->本地数据加载->模型训练->模型测试并计算CER
-##### 运行命令
+#### 运行命令
 ```python
 CUDA_VISIBLE_DEVICES=0,1 python -m torch.distributed.launch --nproc_per_node 2 finetune.py > log.txt 2>&1
 ```
-##### 训练代码主要参数说明
+#### 训练代码主要参数说明
 * modelscope_model_name：需要finetune的modelscope模型名字
 * dataset_path：训练数据目录、需自行提供，目录格式如下：
 ```
