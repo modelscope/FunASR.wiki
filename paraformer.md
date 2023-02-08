@@ -143,7 +143,7 @@ tree ./example_data/
 
 3 directories, 6 files
 ```
-* text文件中存放音频标注，wav.scp文件中存放wav音频绝对路径，样例如下：
+** text文件中存放音频标注，wav.scp文件中存放wav音频绝对路径，样例如下：
 ```
 cat text
 BAC009S0002W0122 而 对 楼市 成交 抑制 作用 最 大 的 限 购
