@@ -8,8 +8,8 @@ FunASR是一个开源的语音识别框架，我们的初衷是希望在语音�
 * [windows](windows环境安装)
 * [docker](docker环境安装)
 ## 快速启动
-* [快速推理](infer)
-* [快速训练](train)
+* [快速推理](快速推理)
+* [快速训练](快速训练)
 ## 模型训练
 ### modelscope模型横向对比
 [https://github.com/alibaba-damo-academy/FunASR/blob/main/docs/modelscope_models.md](https://github.com/alibaba-damo-academy/FunASR/blob/main/docs/modelscope_models.md)
