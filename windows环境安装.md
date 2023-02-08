@@ -85,7 +85,7 @@ git checkout dev/audio_dep
 1. 先安装MaaS-lib框架的依赖，运行： pip install -r requirements.txt -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html 
 2. 然后安装asr的依赖，运行：pip install -r requirements/audio_asr.txt -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html
 
-### 测试
+### 环境测试
 * 在MaaS-lib目录下可以运行demo脚本
 ```
 python demo.py
