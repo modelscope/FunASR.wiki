@@ -1,14 +1,13 @@
 ### conda环境安装
-
 1. anaconda历史版本下载地址，选择相应的版本安装：[https://repo.anaconda.com/archive/](https://repo.anaconda.com/archive/)
-2. 安装anaconda时注意勾选环境变量：
 
+2. 安装anaconda时注意勾选环境变量：
 ![](https://intranetproxy.alipay.com/skylark/lark/0/2023/png/236163/1675844038846-18d6ec41-9b3f-404d-bc09-36f35582c4ee.png#clientId=ua04cfc42-7d86-4&from=paste&id=u39f3546b&originHeight=479&originWidth=585&originalType=url&ratio=1&rotation=0&showTitle=false&status=done&style=none&taskId=u5c3c84e3-bda7-4e2e-856a-be4d82ad400&title=)
 
 3. 安装完成后，点击anaconda prompt命令窗口：
-
 * 运行命令：
 conda config --set show_channel_urls yes
+
 * 打开user下文件 .condarc，把里面的内容替换为清华源：
 ```
 channels:
@@ -21,12 +20,14 @@ channels:
 - [http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/](http://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/)
 show_channel_urls: true
 ```
+
 4. 生成虚拟环境：
 conda create -n funasr python=3.7
 conda activate funasr
 
 ### pytorch安装
 * 参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
+
 * CPU：
 ```
 conda install pytorch torchvision torchaudio cpuonly -c pytorch
@@ -35,13 +36,15 @@ conda install pytorch torchvision torchaudio cpuonly -c pytorch
 ```
 conda install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia
 ```
+
 ### git安装
 * 详见 [Download for Windows](https://git-scm.com/download/win)；
-	使用 git bash clone funasr；
-[https://aliyuque.antfin.com/lzr265946/gqqb6z/zqglpgpv2pcisg36?singleDoc#](https://aliyuque.antfin.com/lzr265946/gqqb6z/zqglpgpv2pcisg36?singleDoc#) 《FunASR for Windows》
-## **5、funasr安装：**
-**git clone **[https://github.com/alibaba/FunASR.git](https://github.com/alibaba/FunASR.git)** && cd FunASR**
-**pip install --editable ./**
+
+### funasr安装:
+```
+git clone [https://github.com/alibaba/FunASR.git](https://github.com/alibaba/FunASR.git) && cd FunASR
+pip install --editable ./
+```
 
 - 报错1：
    - ctc-segmentation (因为没有编译环境，所以编译失败了)   
