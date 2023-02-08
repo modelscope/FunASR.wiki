@@ -126,8 +126,8 @@ modelscope模型资源下载->本地数据加载->模型训练->模型测试并�
 CUDA_VISIBLE_DEVICES=0,1 python -m torch.distributed.launch --nproc_per_node 2 finetune.py > log.txt 2>&1
 ```
 ##### 训练代码主要参数说明
-modelscope_model_name：需要finetune的modelscope模型名字
-dataset_path：训练数据目录、需自行提供，目录格式如下：
+* modelscope_model_name：需要finetune的modelscope模型名字
+* dataset_path：训练数据目录、需自行提供，目录格式如下：
 ```
 tree ./example_data/
 ./example_data/
@@ -143,7 +143,7 @@ tree ./example_data/
 
 3 directories, 6 files
 ```
-text文件中存放音频标注，wav.scp文件中存放wav音频绝对路径，样例如下：
+* text文件中存放音频标注，wav.scp文件中存放wav音频绝对路径，样例如下：
 ```
 cat text
 BAC009S0002W0122 而 对 楼市 成交 抑制 作用 最 大 的 限 购
