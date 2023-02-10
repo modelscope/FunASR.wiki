@@ -115,6 +115,11 @@ modelscope模型资源下载->本地数据加载->模型训练->模型测试并�
 ```python
 CUDA_VISIBLE_DEVICES=0,1 python -m torch.distributed.launch --nproc_per_node 2 finetune.py > log.txt 2>&1
 ```
+如果想在一台机器上跑多个多卡任务，请加上master_port参数，防止DDP通信端口被占用。具体执行命令为:
+```python
+CUDA_VISIBLE_DEVICES=0,1 python -m torch.distributed.launch --nproc_per_node 2 --master_port 47770 finetune.py > log.txt 2>&1
+```
+
 ##### 训练代码主要参数说明
 * modelscope_model_name：需要finetune的modelscope模型名字
 * dataset_path：训练数据目录、需自行提供，目录格式如下：
