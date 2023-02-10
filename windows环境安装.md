@@ -41,6 +41,11 @@ conda install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvi
 ### git安装
 * 详见 [Download for Windows](https://git-scm.com/download/win)
 
+### modelscope安装
+```
+pip install "modelscope[audio_asr]" --upgrade -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html
+```
+
 ### funasr安装:
 ```
 git clone [https://github.com/alibaba/FunASR.git](https://github.com/alibaba/FunASR.git) && cd FunASR
@@ -73,20 +78,10 @@ ERROR: Failed building wheel for ctc-segmentation
 * 解决方案：
 > 安装[Microsoft Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/)，在 Build Tools 中，安装“使用C++的桌面开发”并确保安装详细信息的两项勾选：MSVC生成工具、windows SDK
 
-### modelscope安装
-* 下载Maas-lib
+### 环境测试
 ```
 git clone [http://github.com/Ali-MaaS/MaaS-lib.git](http://github.com/Ali-MaaS/MaaS-lib.git)
 cd MaaS-lib
 git checkout dev/audio_dep
-```
-
-* 安装Maas-lib依赖
-1. 先安装MaaS-lib框架的依赖，运行： pip install -r requirements.txt -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html 
-2. 然后安装asr的依赖，运行：pip install -r requirements/audio_asr.txt -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html
-
-### 环境测试
-* 在MaaS-lib目录下可以运行demo脚本
-```
 python demo.py
 ```
