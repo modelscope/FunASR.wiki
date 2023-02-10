@@ -23,8 +23,10 @@ show_channel_urls: true
 ```
 
 4. 生成虚拟环境：
+```
 conda create -n funasr python=3.7
 conda activate funasr
+```
 
 ### pytorch安装
 * 参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
