@@ -28,7 +28,7 @@ conda create -n funasr python=3.7
 conda activate funasr
 ```
 
-### pytorch安装
+### pytorch安装(version >= 1.7.0)
 * 参考地址：[https://pytorch.org/get-started/locally/](https://pytorch.org/get-started/locally/)：
 
 * CPU：
