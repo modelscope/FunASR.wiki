@@ -79,10 +79,3 @@ ERROR: Failed building wheel for ctc-segmentation
 ```
 * 解决方案：
 > 安装[Microsoft Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/)，在 Build Tools 中，安装“使用C++的桌面开发”并确保安装详细信息的两项勾选：MSVC生成工具、windows SDK
-
-### 环境测试
-```
-git clone [http://github.com/Ali-MaaS/MaaS-lib.git](http://github.com/Ali-MaaS/MaaS-lib.git)
-cd MaaS-lib
-python demo.py
-```
