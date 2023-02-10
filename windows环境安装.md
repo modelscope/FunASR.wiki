@@ -54,7 +54,7 @@ git clone [https://github.com/alibaba/FunASR.git](https://github.com/alibaba/Fun
 pip install --editable ./
 ```
 * 可能的报错及解决方案：
-> ctc-segmentation (因为没有编译环境，所以编译失败了)   
+> ctc-segmentation (因为没有编译环境，所以编译失败)   
 ```
 Building wheel for ctc-segmentation (pyproject.toml) ... error
 error: subprocess-exited-with-error
@@ -77,5 +77,4 @@ error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft 
 note: This error originates from a subprocess, and is likely not a problem with pip.
 ERROR: Failed building wheel for ctc-segmentation
 ```
-* 解决方案：
 > 安装[Microsoft Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/)，在 Build Tools 中，安装“使用C++的桌面开发”并确保安装详细信息的两项勾选：MSVC生成工具、windows SDK
