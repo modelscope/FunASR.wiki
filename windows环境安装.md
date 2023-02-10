@@ -53,7 +53,7 @@ pip install "modelscope[audio_asr]" --upgrade -f https://modelscope.oss-cn-beiji
 git clone [https://github.com/alibaba/FunASR.git](https://github.com/alibaba/FunASR.git) && cd FunASR
 pip install --editable ./
 ```
-* 报错：
+* 可能的报错及解决方案：
 > ctc-segmentation (因为没有编译环境，所以编译失败了)   
 ```
 Building wheel for ctc-segmentation (pyproject.toml) ... error
