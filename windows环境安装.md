@@ -84,6 +84,5 @@ ERROR: Failed building wheel for ctc-segmentation
 ```
 git clone [http://github.com/Ali-MaaS/MaaS-lib.git](http://github.com/Ali-MaaS/MaaS-lib.git)
 cd MaaS-lib
-git checkout dev/audio_dep
 python demo.py
 ```
