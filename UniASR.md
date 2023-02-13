@@ -141,8 +141,8 @@ tree ./example_data/
 text文件中存放音频标注，wav.scp文件中存放wav音频绝对路径，样例如下：
 ```
 cat text
-BAC009S0002W0122 而 对 楼市 成交 抑制 作用 最 大 的 限 购
-BAC009S0002W0123 也 成为 地方 政府 的 眼中 钉
+BAC009S0002W0122 而 对 楼 市 成 交 抑 制 作 用 最 大 的 限 购
+BAC009S0002W0123 也 成 为 地 方 政 府 的 眼 中 钉
 
 cat wav.scp
 BAC009S0002W0122 /mnt/data/wav/train/S0002/BAC009S0002W0122.wav
