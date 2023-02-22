@@ -143,10 +143,12 @@ text文件中存放音频标注，wav.scp文件中存放wav音频绝对路径，
 cat text
 BAC009S0002W0122 而 对 楼 市 成 交 抑 制 作 用 最 大 的 限 购
 BAC009S0002W0123 也 成 为 地 方 政 府 的 眼 中 钉
+IC0004W0044 放 一 首 歌 the sound of silence
 
 cat wav.scp
 BAC009S0002W0122 /mnt/data/wav/train/S0002/BAC009S0002W0122.wav
 BAC009S0002W0123 /mnt/data/wav/train/S0002/BAC009S0002W0123.wav
+IC0004W0044  /mnt/data/wav/train/S0002/IC0004W0044.wav
 ```
 * model_dir：训练模型、配置文件、解码结果保存目录
 * dataset_type：训练dataloader类型。训练数据小于1000小时推荐small，大于1000小时推荐large。small、large dataloader主要的区别在于训练读取数据是否做全局shuffle
