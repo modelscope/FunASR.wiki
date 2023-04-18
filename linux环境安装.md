@@ -14,8 +14,7 @@ pip3 install torch torchvision torchaudio
 更多cuda版本对应的pytorch安装命令，请参考 [https://pytorch.org/get-started/locally](https://pytorch.org/get-started/locally)
 ### modelscope安装
 ```
-pip config set global.index-url https://mirror.sjtu.edu.cn/pypi/web/simple #推荐使用上交pip源
-pip install "modelscope[audio_asr]" -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html
+pip install -U modelscope -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html -i https://mirror.sjtu.edu.cn/pypi/web/simple
 ```
 ### funasr代码下载、安装
 ```
