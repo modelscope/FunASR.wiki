@@ -17,7 +17,12 @@ pip3 install torch torchvision torchaudio
 pip install -U modelscope -f https://modelscope.oss-cn-beijing.aliyuncs.com/releases/repo.html -i https://mirror.sjtu.edu.cn/pypi/web/simple
 ```
 ### funasr代码下载、安装
+pip安装
+```
+pip install -U funasr
+```
+源码安装
 ```
 git clone https://github.com/alibaba-damo-academy/FunASR.git && cd FunASR
-pip install --editable ./
+pip install -e ./
 ```
