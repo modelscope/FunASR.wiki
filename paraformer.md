@@ -115,7 +115,7 @@ if __name__ == '__main__':
 
     infer_params = {}
     infer_params["model_dir"] = "./checkpoint"
-    infer_params["decoding_model_name"] = "20epoch.pth"
+    infer_params["decoding_model_name"] = "20epoch.pb"
     infer_params["test_data_dir"] = "./example_data/test/"
     modelscope_infer(infer_params)
 
